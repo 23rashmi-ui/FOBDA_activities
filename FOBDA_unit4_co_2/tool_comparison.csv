@@ -1,0 +1,4 @@
+Tool,Interactivity,Customization,Main Use
+Matplotlib,Limited by default,High,Static Visualization
+Seaborn,Limited by default,High,Statistical Visualization
+Tableau,High,High,Interactive Dashboard
